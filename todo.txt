@@ -12,12 +12,12 @@
 12. Adding the possibility of converting the mathematical relationship of the image to code with artificial intelligence and OCR
 13. Adding English language
 14. Add symbol or emoji font signs
-15. The ability to search for symptoms is added
+15. The ability to search for sympbols
 16. The possibility of saving display structures and the possibility of calling them are added
 17. The possibility of beautifying the software code font, whether this software or another, for use in presentations, Word, PowerPoint, etc.
 18. The possibility of inserting or converting Persian text and the combination of Persian and mathematical text and the possibility of converting them to svg or indesign 
 19. Better organization of the selection structure of the display of different parts of the software
-20. Adding the ability to copy the post in pdf and save it as pdf
+20. Adding the ability to copy the math in pdf and save it as pdf
 21. The possibility of adding Persian text
 22. The possibility of inserting a table
 23. Adding the ability to drag from the png save button
