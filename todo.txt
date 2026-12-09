@@ -1,0 +1,27 @@
+1. I need to adjust the gate
+2. Improve png quality
+3. The copy with drag is still almost 4 times the size of the copy with the button
+4. Adjustable dimensions
+5. Thank God, the svg copy with the button for PowerPoint works with a transparent background and editable, but the color is transparent.
+6. Add the name of the copy for PowerPoint next to the copy for inkscape
+7. It is great if the dimensions can be determined based on the size of the text
+8. The possibility of moving groups of symbols
+9. Storage of frequently used symbols
+10. Completion of Greek capital letters
+11. General modification of symbols based on standards
+12. Adding the possibility of converting the mathematical relationship of the image to code with artificial intelligence and OCR
+13. Adding English language
+14. Add symbol or emoji font signs
+15. The ability to search for symptoms is added
+16. The possibility of saving display structures and the possibility of calling them are added
+17. The possibility of beautifying the software code font, whether this software or another, for use in presentations, Word, PowerPoint, etc.
+18. The possibility of inserting or converting Persian text and the combination of Persian and mathematical text and the possibility of converting them to svg or indesign 
+19. Better organization of the selection structure of the display of different parts of the software
+20. Adding the ability to copy the post in pdf and save it as pdf
+21. The possibility of adding Persian text
+22. The possibility of inserting a table
+23. Adding the ability to drag from the png save button
+24. Clear button for input LaTeX text
+25. Ability to color parts of svg and png output with desired colors
+26. The possibility of adding chess or music notes, whether in this software or another software
+27. The ability to draw circuits and diagrams can be added, whether in this software or another software
